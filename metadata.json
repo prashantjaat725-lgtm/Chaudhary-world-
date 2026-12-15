@@ -1,0 +1,6 @@
+{
+  "name": "Chaudhary World",
+  "description": "Social gaming hub featuring Who's the Spy, Oh My Card, Mic Grab, Ludo, Jackaroo, Pool, Chess, Astra, Voice Rooms, Daily Tasks, and Daily Login rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

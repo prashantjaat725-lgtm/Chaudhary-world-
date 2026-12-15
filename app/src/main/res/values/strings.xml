@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Chaudhary World</string>
+    <string name="daily_tasks_title">Daily Tasks</string>
+    <string name="daily_login_title">DAILY LOGIN</string>
+    <string name="invite_friend_title">Invite a friend</string>
+    <string name="invite_friend_subtitle">You both get a 15,000 coin red packet when they sign up with your code.</string>
+    <string name="copy_link">Copy link</string>
+    <string name="copied_toast">Invite link copied! Code: 59N3QW</string>
+</resources>
